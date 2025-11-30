@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-11-20T23:37:52.002490",
+  "performance_comparison": {
+    "federated": {
+      "accuracy": 0.984,
+      "precision": 1.0,
+      "recall": 0.972,
+      "f1_score": 0.986
+    },
+    "centralized": {
+      "accuracy": 0.999,
+      "precision": 1.0,
+      "recall": 0.996,
+      "f1_score": 0.998
+    }
+  },
+  "privacy_analysis": {
+    "data_sovereignty": "Maintained - No raw data transfer",
+    "privacy_score": 0.95,
+    "compliance": "GDPR/HIPAA compliant by design"
+  },
+  "performance_tradeoff": {
+    "accuracy_gap": 0.015,
+    "privacy_advantage": "Federated preserves privacy",
+    "recommendation": "Federated suitable for privacy-sensitive environments"
+  }
+}

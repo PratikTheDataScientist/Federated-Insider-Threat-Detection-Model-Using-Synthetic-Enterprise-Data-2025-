@@ -1,0 +1,151 @@
+{
+  "generation_date": "2025-10-27T01:09:26.896135",
+  "total_departments": 5,
+  "departments": {
+    "0": {
+      "department_name": "IT",
+      "cloud_provider": "AWS",
+      "total_users": 20,
+      "total_records": 1200,
+      "user_type_distribution": {
+        "normal": 1020,
+        "negligent": 120,
+        "malicious": 60
+      },
+      "threat_ratio": 0.05,
+      "sequences_count": 200,
+      "features_used": [
+        "logon_frequency",
+        "file_access_count",
+        "http_request_rate",
+        "cpu_utilization",
+        "memory_usage",
+        "network_throughput",
+        "failed_authentication",
+        "after_hours_activity",
+        "data_egress_volume",
+        "privileged_command_count",
+        "suspicious_domain_access",
+        "session_duration",
+        "resource_creation_rate",
+        "security_group_changes",
+        "api_call_frequency"
+      ]
+    },
+    "1": {
+      "department_name": "Finance",
+      "cloud_provider": "Azure",
+      "total_users": 20,
+      "total_records": 1200,
+      "user_type_distribution": {
+        "normal": 1080,
+        "negligent": 120
+      },
+      "threat_ratio": 0.0,
+      "sequences_count": 200,
+      "features_used": [
+        "logon_frequency",
+        "file_access_count",
+        "http_request_rate",
+        "cpu_utilization",
+        "memory_usage",
+        "network_throughput",
+        "failed_authentication",
+        "after_hours_activity",
+        "data_egress_volume",
+        "privileged_command_count",
+        "suspicious_domain_access",
+        "session_duration",
+        "resource_creation_rate",
+        "security_group_changes",
+        "api_call_frequency"
+      ]
+    },
+    "2": {
+      "department_name": "HR",
+      "cloud_provider": "GCP",
+      "total_users": 20,
+      "total_records": 1200,
+      "user_type_distribution": {
+        "normal": 1200
+      },
+      "threat_ratio": 0.0,
+      "sequences_count": 200,
+      "features_used": [
+        "logon_frequency",
+        "file_access_count",
+        "http_request_rate",
+        "cpu_utilization",
+        "memory_usage",
+        "network_throughput",
+        "failed_authentication",
+        "after_hours_activity",
+        "data_egress_volume",
+        "privileged_command_count",
+        "suspicious_domain_access",
+        "session_duration",
+        "resource_creation_rate",
+        "security_group_changes",
+        "api_call_frequency"
+      ]
+    },
+    "3": {
+      "department_name": "Engineering",
+      "cloud_provider": "AWS",
+      "total_users": 20,
+      "total_records": 1200,
+      "user_type_distribution": {
+        "normal": 1020,
+        "malicious": 120,
+        "negligent": 60
+      },
+      "threat_ratio": 0.1,
+      "sequences_count": 200,
+      "features_used": [
+        "logon_frequency",
+        "file_access_count",
+        "http_request_rate",
+        "cpu_utilization",
+        "memory_usage",
+        "network_throughput",
+        "failed_authentication",
+        "after_hours_activity",
+        "data_egress_volume",
+        "privileged_command_count",
+        "suspicious_domain_access",
+        "session_duration",
+        "resource_creation_rate",
+        "security_group_changes",
+        "api_call_frequency"
+      ]
+    },
+    "4": {
+      "department_name": "Marketing",
+      "cloud_provider": "Azure",
+      "total_users": 20,
+      "total_records": 1200,
+      "user_type_distribution": {
+        "normal": 1200
+      },
+      "threat_ratio": 0.0,
+      "sequences_count": 200,
+      "features_used": [
+        "logon_frequency",
+        "file_access_count",
+        "http_request_rate",
+        "cpu_utilization",
+        "memory_usage",
+        "network_throughput",
+        "failed_authentication",
+        "after_hours_activity",
+        "data_egress_volume",
+        "privileged_command_count",
+        "suspicious_domain_access",
+        "session_duration",
+        "resource_creation_rate",
+        "security_group_changes",
+        "api_call_frequency"
+      ]
+    }
+  }
+}
